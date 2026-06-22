@@ -1,0 +1,40 @@
+{
+  "name": "@aether-bot/itsraphaelakosyt",
+  "version": "1.0.0",
+  "description": "Free local rule-based Aether AI API and Node.js client for the Aether Client Discord bot.",
+  "keywords": [
+    "aether-client",
+    "discord-bot",
+    "express-api",
+    "rule-based"
+  ],
+  "author": "ItsRaphaelakosYT / Aether Studios",
+  "main": "src/aetherClient.js",
+  "exports": {
+    ".": "./src/aetherClient.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "data/cooldowns.json",
+    ".env.example",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aether-bot/itsraphaelakosyt.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  }
+}
